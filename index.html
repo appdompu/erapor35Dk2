@@ -1229,7 +1229,7 @@
       document.getElementById('activeSemesterSelect').value = String(appState.activeSemester || 1);
       document.getElementById('phaseBadge').textContent = 'Fase A • Kelas 2 • Semester ' + appState.activeSemester;
       document.getElementById('topSchoolSubtitle').textContent =
-        'Satuan Pendidikan: ' + FIXED_SCHOOL_NAME + ' • Wali Kelas: ' + waliName + ' • Tahun Pelajaran ' + (appState.schoolProfile.academicYear || '2025/2026');
+        'Satuan Pendidikan: ' + FIXED_SCHOOL_NAME + ' • Tahun Pelajaran ' + (appState.schoolProfile.academicYear || '2025/2026');
 
       renderTopUserControls();
       renderProfileAndStudents();
